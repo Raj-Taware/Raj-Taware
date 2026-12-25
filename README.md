@@ -7,4 +7,4 @@ I'm Raj, an undergrad at BITS Pilani, Goa. I work on AI safety and interpretabil
 
 I also contribute to open-source weather models. I [sped up graph creation 2–3x](https://github.com/mllam/weather-model-graphs/pull/142) in weather-model-graphs and [fixed dropped figures in MLflow logging](https://github.com/mllam/neural-lam/pull/499) in neural-lam.
 
-[Portfolio](https://raj-taware.github.io/trial/) · [Hugging Face](https://huggingface.co/Raj-taware)
+[Hugging Face](https://huggingface.co/Raj-taware)
